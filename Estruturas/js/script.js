@@ -1,39 +1,73 @@
-// Variaveis
-let nome = "Ramon";
+// // Variaveis
+// let nome = "Ramon";
 
-console.log(nome);
+// console.log(nome);
 
-nome = "ramon nascimento";
+// nome = "ramon nascimento";
 
-console.log(nome);
+// console.log(nome);
 
-const idade = 31;
+// const idade = 31;
 
-console.log(idade);
+// console.log(idade);
 
-// prompt
+// // prompt
 
-//  const age = prompt("Digite a sua idade:");
+// //  const age = prompt("Digite a sua idade:");
 
-//  console.log(`sua idade é ${age}`);
+// //  console.log(`sua idade é ${age}`);
 
- // Alert
+//  // Alert
 
-// alert(`sua idade é ${age}`);
+// // alert(`sua idade é ${age}`);
 
 
-// math
+// // math
 
-console.log(Math.max(5, 2, 1, 50));
+// console.log(Math.max(5, 2, 1, 50));
 
-console.log(Math.floor(3.14));
+// console.log(Math.floor(3.14));
 
-console.log(Math.ceil(3.14))
+// console.log(Math.ceil(3.14))
 
-// console
+// // console
 
-console.log("teste");
+// console.log("teste");
 
-console.error("erro")
+// console.error("erro")
 
-console.warn("Aviso!")
+// console.warn("Aviso!")
+
+//If
+
+const m = 10;
+
+if(m > 5){
+    console.log("M é maior que 5");
+}
+const user = "João";
+
+if(user === "João"){
+    console.log("seu nome é joao")
+}
+
+//else
+
+const loggedIn = true
+
+if(loggedIn){
+    console.log("Esta autenticado")   
+} else {
+    console.log("Não esta autenticado")
+}
+
+//else if
+
+if(1>2){
+    console.log("Teste")
+}else if( 2 > 3){
+    console.log("Teste 2")
+}else if( 5 > 1) {
+ console.log("agora sim!")
+}
+
