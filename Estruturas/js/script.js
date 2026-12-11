@@ -98,6 +98,25 @@
 
 // FOR
 
-for(let t = 0; t < 10; t++){
-    console.log(`repetindo...`)
-}
+// for(let t = 0; t < 10; t++){
+//     console.log(`repetindo...`)
+// }
+
+
+// switch
+
+// const job = "Programador"
+
+// switch(job){
+//     case "Programador":
+//         console.log("Voce é um Programador")
+//         break
+//     case "Advogado":
+//         console.log("Voce é um advogado")
+//         break 
+//     case "engenheiro":
+//         console.log("voce é um engenheiro")
+//         break
+//     default:
+//         console.log("Profissão não encontrada")           
+// }
