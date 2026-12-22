@@ -26,17 +26,50 @@
 
 // Return
 
-const a = 2;
-const b = 30;
-const c = 5;
+// const a = 2;
+// const b = 30;
+// const c = 5;
 
 
-function mult(n1 ,n2){
-    return n1 * n2;
+// function mult(n1 ,n2){
+//     return n1 * n2;
+// }
+
+// const resultado = mult(a , b)
+
+// console.log(resultado)
+
+// console.log(mult(a , c))
+
+
+// arrow function
+
+// const testeArrow = () =>{
+//     console.log("Este é uma arrow function");
+// };
+
+// testeArrow();
+
+
+// const parOuImpar = (n) => {
+//     if(n % 2 === 0){
+//         console.log("Par");
+//         return
+//     }
+//     console.log("Impar")
+// }
+
+// parOuImpar(6)
+
+// mais de arrow function
+
+const raizQuadrada = (x) => {
+    console.log(x * x)
+    return
 }
 
-const resultado = mult(a , b)
+raizQuadrada(3)
 
-console.log(resultado)
+const raizQuadrada2 = (x) => x * x;
 
-console.log(mult(a , c))
+raizQuadrada2(console.log(10))
